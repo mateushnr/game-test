@@ -1,0 +1,21 @@
+# Dependencies (frontend & server)
+node_modules/
+
+# Build output (generated via `npm run build` before uploading to S3)
+dist/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & caches
+*.log
+npm-debug.log*
+.vite/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
